@@ -1,142 +1,437 @@
-/* Basic Page Styling */
+/* Base Page Styling */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f6;
+  color: #1e293b;
   margin: 0;
   padding: 0;
+  line-height: 1.5;
 }
 
-/* Header and Navigation Bar */
+/* Header & Navigation Bar */
 .header {
-  background-color: #2c3e50;
+  background-color: #0f172a;
   color: #ffffff;
-  padding: 15px 20px;
+  padding: 22px 15px;
   text-align: center;
+  border-bottom: 4px solid #38bdf8;
 }
 
 .header h1 {
-  margin: 0 0 12px 0;
-  font-size: 24px;
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.logo-accent {
+  color: #38bdf8;
+}
+
+.tagline {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 6px 0 16px 0;
 }
 
 .nav a {
-  color: #ffffff;
-  text-decoration: none;
-  padding: 8px 14px;
-  margin: 3px;
-  border: 1px solid #ffffff;
   display: inline-block;
+  color: #e2e8f0;
+  background-color: #1e293b;
+  text-decoration: none;
+  padding: 9px 16px;
+  margin: 4px;
+  border: 1px solid #334155;
+  border-radius: 5px;
   font-size: 14px;
+  font-weight: bold;
 }
 
-.nav a:hover {
-  background-color: #ffffff;
-  color: #2c3e50;
+.nav a:hover,
+.nav a.active-link {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #38bdf8;
 }
 
 /* Main Centered Container */
 .container {
-  width: 90%;
-  max-width: 900px;
-  margin: 20px auto;
+  width: 92%;
+  max-width: 940px;
+  margin: 25px auto;
 }
 
-/* Content Box / Card */
+/* Creative Hero Banner */
+.hero-box {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 30px 25px;
+  margin-bottom: 24px;
+  border: 1px solid #1d4ed8;
+  border-bottom: 5px solid #38bdf8;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.hero-box h2 {
+  color: #ffffff;
+  border: none;
+  font-size: 26px;
+  margin: 0 0 10px 0;
+  padding: 0;
+}
+
+.hero-box p {
+  color: #dbeafe;
+  font-size: 15px;
+  max-width: 650px;
+  margin: 0 auto 18px auto;
+}
+
+.btn-hero {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  padding: 11px 22px;
+  margin: 5px;
+  border: 2px solid #38bdf8;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-hero:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn-hero-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 22px;
+  margin: 5px;
+  border: 2px solid #93c5fd;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-hero-outline:hover {
+  background-color: #ffffff;
+  color: #1e3a8a;
+  border-color: #ffffff;
+}
+
+/* Hero Stats Row */
+.stats-row {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #3b82f6;
+}
+
+.stat-box {
+  display: inline-block;
+  width: 150px;
+  background-color: #172554;
+  border: 1px solid #3b82f6;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 6px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+/* Standard Content Box with 3D Bottom Border */
 .box {
   background-color: #ffffff;
-  border: 1px solid #cccccc;
-  padding: 20px;
-  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-bottom: 4px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 24px;
 }
 
 h2 {
-  color: #2c3e50;
-  border-bottom: 2px solid #2c3e50;
-  padding-bottom: 6px;
+  color: #0f172a;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
   margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 20px;
 }
 
-h3 {
-  color: #1a5276;
-  margin: 0 0 6px 0;
+.section-heading {
+  border-bottom: 3px solid #2563eb;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.section-sub {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+/* Company Logo Boxes */
+.company-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  text-align: center;
+}
+
+.company-box {
+  display: inline-block;
+  width: 165px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #2563eb;
+  border-bottom: 3px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 15px 10px;
+  margin: 8px;
+  text-align: center;
+}
+
+.company-box:hover {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+  border-top-color: #0f172a;
+}
+
+.company-box img {
+  width: 85px;
+  height: 52px;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  background-color: #ffffff;
+  padding: 4px;
+  margin-bottom: 8px;
+}
+
+.company-title {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.role-badge {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 9px;
+  border-radius: 12px;
+}
+
+/* Job Listing Cards with Colored Left Accent */
+.job-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 6px solid #2563eb;
+  border-bottom: 3px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.job-card:hover {
+  background-color: #f8fafc;
+  border-left-color: #10b981;
+  border-color: #94a3b8;
+}
+
+.job-card h3 {
+  color: #0f172a;
+  margin: 10px 0 6px 0;
+  font-size: 19px;
 }
 
 .meta {
-  color: #666666;
+  color: #475569;
   font-size: 14px;
   margin-bottom: 10px;
 }
 
+/* Top Pills on Job Cards */
+.pill-urgent {
+  display: inline-block;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 9px;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+.pill-remote {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 9px;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+.pill-salary {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #b45309;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 9px;
+  border-radius: 4px;
+}
+
 /* Skill Tags */
+.tag-row {
+  margin: 10px 0 6px 0;
+}
+
 .tag {
   display: inline-block;
-  background-color: #eaf2f8;
-  color: #1a5276;
-  border: 1px solid #aed6f1;
-  padding: 3px 8px;
-  margin-right: 5px;
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 4px 10px;
+  margin-right: 6px;
   margin-top: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* 3-Step Workflow Boxes */
+.center-text {
+  text-align: center;
+}
+
+.step-box {
+  display: inline-block;
+  width: 245px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 8px;
+  text-align: center;
+}
+
+.step-box:hover {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.step-num {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.step-box h4 {
+  margin: 6px 0;
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.step-box p {
+  margin: 0;
+  color: #64748b;
   font-size: 13px;
 }
 
 /* Buttons */
 .btn {
   display: inline-block;
-  background-color: #2980b9;
+  background-color: #2563eb;
   color: #ffffff;
   text-decoration: none;
-  padding: 8px 15px;
-  border: 1px solid #2980b9;
+  padding: 10px 18px;
+  border: 1px solid #2563eb;
+  border-bottom: 3px solid #1d4ed8;
+  border-radius: 5px;
   margin-top: 12px;
-  margin-right: 6px;
+  margin-right: 8px;
   font-size: 14px;
+  font-weight: bold;
   cursor: pointer;
 }
 
 .btn:hover {
-  background-color: #1f618d;
-  border-color: #1f618d;
+  background-color: #1d4ed8;
+  border-color: #1e40af;
 }
 
 .btn-outline {
   display: inline-block;
   background-color: #ffffff;
-  color: #2980b9;
+  color: #2563eb;
   text-decoration: none;
-  padding: 8px 15px;
-  border: 1px solid #2980b9;
+  padding: 10px 18px;
+  border: 1px solid #2563eb;
+  border-bottom: 3px solid #93c5fd;
+  border-radius: 5px;
   margin-top: 12px;
-  margin-right: 6px;
+  margin-right: 8px;
   font-size: 14px;
+  font-weight: bold;
 }
 
 .btn-outline:hover {
-  background-color: #2980b9;
-  color: #ffffff;
+  background-color: #eff6ff;
+  color: #1d4ed8;
 }
 
 .btn-danger {
   display: inline-block;
-  background-color: #c0392b;
+  background-color: #dc2626;
   color: #ffffff;
   text-decoration: none;
   padding: 6px 12px;
-  border: 1px solid #c0392b;
+  border: 1px solid #dc2626;
+  border-radius: 4px;
   font-size: 13px;
 }
 
 .btn-danger:hover {
-  background-color: #922b21;
-  border-color: #922b21;
+  background-color: #991b1b;
 }
 
 /* Forms and Inputs */
+.form-highlight {
+  border-top: 5px solid #10b981;
+}
+
 label {
   display: block;
   font-weight: bold;
-  margin-top: 12px;
-  margin-bottom: 4px;
+  color: #1e293b;
+  margin-top: 14px;
+  margin-bottom: 5px;
   font-size: 14px;
 }
 
@@ -144,69 +439,82 @@ input,
 select,
 textarea {
   width: 96%;
-  padding: 8px;
-  border: 1px solid #bbbbbb;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  background-color: #f8fafc;
   font-size: 14px;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 input:hover,
 select:hover,
 textarea:hover {
-  border-color: #2980b9;
+  border-color: #2563eb;
+  background-color: #ffffff;
 }
 
-/* Tables */
+/* Tables (For Applications & Admin Pages) */
 table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 th,
 td {
-  border: 1px solid #cccccc;
-  padding: 10px;
+  border: 1px solid #cbd5e1;
+  padding: 11px;
   text-align: left;
   font-size: 14px;
 }
 
 th {
-  background-color: #eaf2f8;
-  color: #2c3e50;
+  background-color: #eff6ff;
+  color: #0f172a;
 }
 
 tr:hover {
-  background-color: #f9f9f9;
+  background-color: #f8fafc;
 }
 
 /* Status Text Colors */
 .status-green {
-  color: #1e8449;
+  color: #15803d;
   font-weight: bold;
 }
 
 .status-orange {
-  color: #d68910;
+  color: #b45309;
   font-weight: bold;
 }
 
 .status-blue {
-  color: #2874a6;
+  color: #1d4ed8;
   font-weight: bold;
 }
 
 .status-red {
-  color: #c0392b;
+  color: #b91c1c;
   font-weight: bold;
 }
 
 /* Footer */
 .footer {
-  background-color: #2c3e50;
-  color: #ffffff;
+  background-color: #0f172a;
+  color: #e2e8f0;
   text-align: center;
-  padding: 15px;
-  margin-top: 30px;
+  padding: 20px;
+  margin-top: 35px;
+  border-top: 4px solid #2563eb;
   font-size: 14px;
+}
+
+.footer p {
+  margin: 4px 0;
+}
+
+.footer-sub {
+  color: #94a3b8;
+  font-size: 13px;
 }
