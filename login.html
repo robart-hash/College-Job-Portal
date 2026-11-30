@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Board Portal - Login &amp; Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Job Board Portal</h1>
+    <div class="nav">
+      <a href="index.html">Find Jobs</a>
+      <a href="applications.html">Applications &amp; Saved</a>
+      <a href="profile.html">Profile &amp; Resume</a>
+      <a href="admin.html">Post Job / Admin</a>
+      <a href="login.html">Login / Register</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- Login Form -->
+    <div class="box">
+      <h2>User Login</h2>
+      <form action="index.html" method="get">
+        <label for="login-email">Email Address *</label>
+        <input type="email" id="login-email" name="login_email" placeholder="Enter your email" required>
+
+        <label for="login-password">Password *</label>
+        <input type="password" id="login-password" name="login_password" placeholder="Enter your password" required>
+
+        <label for="role">Login As *</label>
+        <select id="role" name="role" required>
+          <option value="candidate">Job Seeker</option>
+          <option value="employer">Employer</option>
+          <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </div>
+
+    <!-- Registration Form -->
+    <div class="box">
+      <h2>New User Registration</h2>
+      <form action="profile.html" method="get">
+        <label for="reg-name">Full Name *</label>
+        <input type="text" id="reg-name" name="reg_name" placeholder="Enter your full name" required>
+
+        <label for="reg-email">Email Address *</label>
+        <input type="email" id="reg-email" name="reg_email" placeholder="Enter your email" required>
+
+        <label for="reg-type">Account Type *</label>
+        <select id="reg-type" name="reg_type" required>
+          <option value="">-- Select Account Type --</option>
+          <option value="candidate">Job Seeker</option>
+          <option value="employer">Employer</option>
+        </select>
+
+        <label for="reg-password">Create Password *</label>
+        <input type="password" id="reg-password" name="reg_password" placeholder="Create a password" required>
+
+        <button type="submit" class="btn">Register</button>
+      </form>
+    </div>
+
+  </div>
+<br><br><br>
+  <div class="footer">
+    Job Board Portal | Group RK4P26EFA13 - RK4P26EFA15
+  </div>
+
+</body>
+</html>
