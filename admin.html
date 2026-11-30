@@ -3,61 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Job Board Portal - Profile &amp; Resume</title>
+  <title>Job Board Portal - Post Job &amp; Admin</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+ 
+
+  <!-- Main Header & Navigation -->
   <div class="header">
-    <h1>Job Board Portal</h1>
+    <h1>JOB BOARD <span class="logo-accent">PORTAL</span></h1>
+    <p class="tagline">Verified Roles &bull; Direct Recruiter Access &bull; Zero Middlemen</p>
     <div class="nav">
       <a href="index.html">Find Jobs</a>
       <a href="applications.html">Applications &amp; Saved</a>
       <a href="profile.html">Profile &amp; Resume</a>
-      <a href="admin.html">Post Job / Admin</a>
+      <a href="admin.html" class="active-link">Post Job / Admin</a>
       <a href="login.html">Login / Register</a>
     </div>
   </div>
 
   <div class="container">
 
-    <!-- Current Profile Details -->
-    <div class="box">
-      <h2>My Profile Summary</h2>
-      <p><strong>Full Name:</strong> Rahul Sharma</p>
-      <p><strong>Email:</strong> rahul.sharma@example.com</p>
-      <p><strong>Education:</strong> B.Tech in Computer Science &amp; Engineering</p>
-      <p><strong>Skills:</strong> HTML, CSS, C++, Python</p>
-      <p><strong>Current Resume:</strong> Rahul_Sharma_Resume.pdf</p>
+    <!-- Employer & Admin Hero Banner -->
+    <div class="hero-box">
+      <span class="hero-kicker">EMPLOYER &amp; ADMIN CONSOLE</span>
+      <h2>Publish Job Openings &amp; Moderate Portal Listings</h2>
+      <p>Recruiters can publish structured job records while administrators verify, approve, or remove listings to maintain portal quality.</p>
+
+      <div class="hero-actions">
+        <a href="#post-job-section" class="btn-hero">Post a New Job &rarr;</a>
+        <a href="#moderation-queue" class="btn-hero-outline">Review Pending Queue</a>
+      </div>
+
+      <!-- 4-Box Admin Metrics Row -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-number">80+</span>
+          <span class="stat-label">Active Listings</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">8</span>
+          <span class="stat-label">Verified Partners</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Pending Approval</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Flagged Record</span>
+        </div>
+      </div>
     </div>
 
-    <!-- Edit Profile & Upload Resume Form -->
-    <div class="box">
-      <h2>Update Profile &amp; Resume</h2>
-      <form action="profile.html" method="get">
-        <label for="name">Full Name *</label>
-        <input type="text" id="name" name="name" value="Rahul Sharma" required>
+    <!-- Two-Tone Create Job Record Form -->
+    <div id="post-job-section" class="apply-wrapper">
+      <div class="apply-header">
+        <span class="apply-tag">EMPLOYER PORTAL</span>
+        <h2>Post a New Job Opportunity</h2>
+        <p>Fill out the structured role details below to submit a new listing for candidate applications.</p>
+      </div>
 
-        <label for="email">Email Address *</label>
-        <input type="email" id="email" name="email" value="rahul.sharma@example.com" required>
+      <div class="apply-body">
+        <form action="admin.html" method="get">
+          <label for="job-title">Job Title *</label>
+          <input type="text" id="job-title" name="job_title" placeholder="e.g. Junior Web Developer, C++ Systems Intern" required>
 
-        <label for="education">Education *</label>
-        <input type="text" id="education" name="education" value="B.Tech in Computer Science & Engineering" required>
+          <label for="company">Company Name *</label>
+          <input type="text" id="company" name="company" placeholder="e.g. Google, Nvidia, Paytm" required>
 
-        <label for="skills">Skills *</label>
-        <input type="text" id="skills" name="skills" value="HTML, CSS, C++, Python" required>
+          <label for="location">Job Location / Work Mode *</label>
+          <input type="text" id="location" name="location" placeholder="e.g. Bengaluru, Hyderabad, Remote" required>
 
-        <label for="resume">Upload Resume (PDF or DOC) *</label>
-        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+          <label for="type">Employment Type *</label>
+          <select id="type" name="type" required>
+            <option value="">-- Select Employment Type --</option>
+            <option value="Full-Time">Full-Time Role</option>
+            <option value="Internship">Internship</option>
+            <option value="Remote">Remote / Hybrid</option>
+          </select>
 
-        <button type="submit" class="btn">Save Profile</button>
-      </form>
+          <label for="salary">Annual CTC / Monthly Stipend *</label>
+          <input type="text" id="salary" name="salary" placeholder="e.g. ₹14.0 – 18.0 LPA or ₹50,000 / Month" required>
+
+          <label for="skills-req">Required Skills (Comma Separated) *</label>
+          <input type="text" id="skills-req" name="skills_req" placeholder="e.g. HTML5, CSS3, C++, Python, SQL" required>
+
+          <label for="description">Role Responsibilities &amp; Description *</label>
+          <textarea id="description" name="description" rows="4" placeholder="Enter clear role expectations, eligibility criteria, and team overview..." required></textarea>
+
+          <button type="submit" class="btn-submit">Publish Job Record &rarr;</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Admin Moderation Queue Table -->
+    <div id="moderation-queue" class="box search-panel">
+      <h2>Admin Moderation Queue</h2>
+      <p class="section-sub">Approve verified employer submissions or remove flagged and unverified listings.</p>
+
+      <!-- Filter Pills -->
+      <div class="category-bar">
+        <span class="cat-label">Filter Queue:</span>
+        <a href="#moderation-queue" class="cat-pill">All Records (5)</a>
+        <a href="#moderation-queue" class="cat-pill">Approved (3)</a>
+        <a href="#moderation-queue" class="cat-pill">Pending Review (1)</a>
+        <a href="#moderation-queue" class="cat-pill">Flagged (1)</a>
+      </div>
+
+      <table>
+        <tr>
+          <th>Job ID</th>
+          <th>Job Title</th>
+          <th>Company</th>
+          <th>Status</th>
+          <th>Admin Action</th>
+        </tr>
+        <tr>
+          <td><strong>#JP-101</strong></td>
+          <td>Frontend Web Developer</td>
+          <td>Google</td>
+          <td><span class="badge-shortlisted">Approved</span></td>
+          <td><a href="admin.html" class="btn-sm-danger">Remove</a></td>
+        </tr>
+        <tr>
+          <td><strong>#JP-102</strong></td>
+          <td>Software Engineering Intern</td>
+          <td>Jane Street</td>
+          <td><span class="badge-shortlisted">Approved</span></td>
+          <td><a href="admin.html" class="btn-sm-danger">Remove</a></td>
+        </tr>
+        <tr>
+          <td><strong>#JP-103</strong></td>
+          <td>GPU &amp; AI Systems Engineer</td>
+          <td>Nvidia</td>
+          <td><span class="badge-shortlisted">Approved</span></td>
+          <td><a href="admin.html" class="btn-sm-danger">Remove</a></td>
+        </tr>
+        <tr>
+          <td><strong>#JP-104</strong></td>
+          <td>Cloud Infrastructure Engineer</td>
+          <td>Microsoft</td>
+          <td><span class="badge-review">Pending Review</span></td>
+          <td>
+            <a href="admin.html" class="btn-sm">Approve</a>
+            <a href="admin.html" class="btn-sm-danger">Reject</a>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>#JP-105</strong></td>
+          <td>Data Entry (Unverified Link)</td>
+          <td>QuickCash Co.</td>
+          <td><span class="badge-rejected">Flagged</span></td>
+          <td><a href="admin.html" class="btn-sm-danger">Delete</a></td>
+        </tr>
+      </table>
     </div>
 
   </div>
-<br><br><br>
+
+  <!-- Rich Footer -->
   <div class="footer">
-    Job Board Portal | Group RK4P26EFA13 - RK4P26EFA15
+    <div class="footer-links">
+      <a href="index.html">Browse Jobs</a> &bull;
+      <a href="applications.html">Track Status</a> &bull;
+      <a href="profile.html">Candidate Profile</a> &bull;
+      <a href="admin.html">Employer &amp; Admin Panel</a> &bull;
+      <a href="login.html">Account Access</a>
+    </div>
+    <p><strong>JOB BOARD PORTAL</strong> &mdash; Structured Career &amp; Recruitment Management System</p>
+    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15 &bull; Built with Pure HTML5 &amp; CSS3</p>
   </div>
 
 </body>

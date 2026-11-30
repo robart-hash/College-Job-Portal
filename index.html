@@ -8,10 +8,12 @@
 </head>
 <body>
 
-  <!-- Top Navigation Header -->
+ 
+
+  <!-- Main Header & Navigation -->
   <div class="header">
     <h1>JOB BOARD <span class="logo-accent">PORTAL</span></h1>
-    <p class="tagline">Verified Tech Roles &bull; Direct Applications &bull; Real-Time Tracking</p>
+    <p class="tagline">Verified Roles &bull; Direct Recruiter Access &bull; Zero Middlemen</p>
     <div class="nav">
       <a href="index.html" class="active-link">Find Jobs</a>
       <a href="applications.html">Applications &amp; Saved</a>
@@ -23,223 +25,282 @@
 
   <div class="container">
 
-    <!-- Creative Hero Banner -->
+    <!-- Two-Tone Hero Banner -->
     <div class="hero-box">
-      <h2>Launch Your Career in Tech &amp; Finance</h2>
-      <p>Connect directly with top global recruiters, bookmark roles, and track every application in one clean workspace.</p>
-      <a href="#job-list" class="btn-hero">Explore Openings</a>
-      <a href="#apply-section" class="btn-hero-outline">Quick Apply</a>
+      <span class="hero-kicker">NEXT-GEN CAREER PLATFORM</span>
+      <h2>Land High-Impact Roles in Tech, AI &amp; Quantitative Finance</h2>
+      <p>Explore curated opportunities from industry leaders, compare compensation transparently, and track your application status from submission to offer.</p>
 
+      <div class="hero-actions">
+        <a href="#job-list" class="btn-hero">Browse Featured Jobs &rarr;</a>
+        <a href="#apply-section" class="btn-hero-outline">Fast-Track Apply</a>
+      </div>
+
+      <!-- 4-Box Live Metrics Row -->
       <div class="stats-row">
         <div class="stat-box">
-          <span class="stat-number">120+</span>
-          <span class="stat-label">Active Jobs</span>
+          <span class="stat-number">80+</span>
+          <span class="stat-label">Verified Openings</span>
         </div>
         <div class="stat-box">
           <span class="stat-number">8</span>
-          <span class="stat-label">Top Companies</span>
+          <span class="stat-label">Global Partners</span>
         </div>
         <div class="stat-box">
-          <span class="stat-number">24 Hr</span>
-          <span class="stat-label">Fast Review</span>
+          <span class="stat-number">₹24 LPA</span>
+          <span class="stat-label">Avg. Tech Package</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">48 Hrs</span>
+          <span class="stat-label">Resume Screening</span>
         </div>
       </div>
     </div>
 
-    <!-- Search and Filter Section -->
-    <div class="box">
+    <!-- Search, Filter & Quick Category Tags -->
+    <div class="box search-panel">
       <h2>Search &amp; Filter Opportunities</h2>
-      <form action="#job-list" method="get">
-        <label for="keyword">Job Title, Company, or Skill:</label>
-        <input type="text" id="keyword" name="keyword" placeholder="e.g. Frontend Developer, C++, Python, Quantitative Analyst">
+      <p class="section-sub">Filter roles by skill stack, city, or employment track.</p>
 
-        <label for="location">Preferred Location:</label>
-        <input type="text" id="location" name="location" placeholder="e.g. Bengaluru, Remote, Mumbai, New York">
+      <!-- Quick Category Filter Pills -->
+      <div class="category-bar">
+        <span class="cat-label">Popular Tracks:</span>
+        <a href="#job-list" class="cat-pill">Software Engineering</a>
+        <a href="#job-list" class="cat-pill">C++ &amp; Systems</a>
+        <a href="#job-list" class="cat-pill">AI &amp; GPU Computing</a>
+        <a href="#job-list" class="cat-pill">Data &amp; FinTech</a>
+        <a href="#job-list" class="cat-pill">Remote Internships</a>
+      </div>
+
+      <form action="#job-list" method="get">
+        <label for="keyword">Job Title, Company, or Technical Skill:</label>
+        <input type="text" id="keyword" name="keyword" placeholder="e.g. Frontend Developer, C++, Python, Quantitative Trading">
+
+        <label for="location">Preferred City or Work Mode:</label>
+        <input type="text" id="location" name="location" placeholder="e.g. Bengaluru, Hyderabad, Pune, Remote">
 
         <label for="job-type">Employment Type:</label>
         <select id="job-type" name="job_type">
           <option value="">All Job Types</option>
           <option value="full-time">Full-Time Role</option>
           <option value="internship">Summer / Winter Internship</option>
-          <option value="remote">Work From Home / Remote</option>
+          <option value="remote">Remote / Hybrid</option>
         </select>
 
-        <button type="submit" class="btn">Search Jobs</button>
-        <a href="#job-list" class="btn-outline">Reset Filters</a>
+        <button type="submit" class="btn">Search Openings</button>
+        <a href="#job-list" class="btn-outline">Clear Filters</a>
       </form>
     </div>
 
-    <!-- Top Hiring Companies Section -->
+    <!-- Brand-Accented Top Hiring Companies Grid -->
     <div class="box">
       <h2>Top Hiring Companies</h2>
-      <p class="section-sub">Hover over a company card to highlight partner recruiters.</p>
+      <p class="section-sub">Each partner card features its signature brand accent &mdash; hover to inspect active hiring pipelines.</p>
+
       <ul class="company-list">
-        <li class="company-box">
+        <li class="company-box brand-google">
           <img src="google.png" alt="Google Logo">
           <span class="company-title">Google</span>
+          <span class="company-sector">Cloud &amp; Search</span>
           <span class="role-badge">14 Open Roles</span>
         </li>
-        <li class="company-box">
+        <li class="company-box brand-microsoft">
           <img src="microsoft.png" alt="Microsoft Logo">
           <span class="company-title">Microsoft</span>
+          <span class="company-sector">Enterprise &amp; AI</span>
           <span class="role-badge">11 Open Roles</span>
         </li>
-        <li class="company-box">
+        <li class="company-box brand-janestreet">
           <img src="janestreet.png" alt="Jane Street Logo">
           <span class="company-title">Jane Street</span>
+          <span class="company-sector">Quant &amp; Systems</span>
           <span class="role-badge">5 Open Roles</span>
         </li>
-        <li class="company-box">
-          <img src="amazon.png" alt="Amazon Logo">
+        <li class="company-box brand-amazon">
+          <img src="amazon.jpg" alt="Amazon Logo">
           <span class="company-title">Amazon</span>
+          <span class="company-sector">AWS &amp; E-Commerce</span>
           <span class="role-badge">19 Open Roles</span>
         </li>
-        <li class="company-box">
+        <li class="company-box brand-netflix">
           <img src="netflix.png" alt="Netflix Logo">
           <span class="company-title">Netflix</span>
+          <span class="company-sector">Streaming Infra</span>
           <span class="role-badge">6 Open Roles</span>
         </li>
-        <li class="company-box">
-          <img src="nvidia.png" alt="Nvidia Logo">
+        <li class="company-box brand-nvidia">
+          <img src="nvidiaa.png" alt="Nvidia Logo">
           <span class="company-title">Nvidia</span>
+          <span class="company-sector">GPUs &amp; Deep Learning</span>
           <span class="role-badge">9 Open Roles</span>
         </li>
-        <li class="company-box">
-          <img src="onlyfans.png" alt="OnlyFans Logo">
+        <li class="company-box brand-onlyfans">
+          <img src="onlyfans.jpg" alt="OnlyFans Logo">
           <span class="company-title">OnlyFans</span>
+          <span class="company-sector">Creator Platform</span>
           <span class="role-badge">4 Open Roles</span>
         </li>
-        <li class="company-box">
-          <img src="paytm.png" alt="Paytm Logo">
+        <li class="company-box brand-paytm">
+          <img src="Paytm_Logo.png" alt="Paytm Logo">
           <span class="company-title">Paytm</span>
+          <span class="company-sector">Digital FinTech</span>
           <span class="role-badge">12 Open Roles</span>
         </li>
       </ul>
     </div>
 
-    <!-- Job Listings Section -->
+    <!-- Featured Job Listings -->
     <div id="job-list">
       <h2 class="section-heading">Featured Job Openings</h2>
 
       <div class="job-card">
-        <span class="pill-urgent">HIRING NOW</span>
-        <span class="pill-salary">₹18.0 – 24.0 LPA</span>
+        <div class="badge-bar">
+          <span class="pill-urgent">FEATURED ROLE</span>
+          <span class="pill-type">FULL-TIME</span>
+          <span class="pill-salary">CTC: ₹18.0 &ndash; 24.0 LPA</span>
+        </div>
         <h3>Frontend Web Developer</h3>
-        <div class="meta"><strong>Company:</strong> Google &bull; <strong>Location:</strong> Bengaluru, India &bull; <strong>Type:</strong> Full-Time</div>
-        <p>Design fast, accessible, and responsive web interfaces for next-generation cloud and search products.</p>
+        <div class="meta"><strong>Company:</strong> Google &bull; <strong>Location:</strong> Bengaluru, India &bull; <strong>Experience:</strong> 0&ndash;2 Years</div>
+        <p>Build ultra-fast, responsive, and accessible web applications for next-generation search and workspace tools.</p>
         <div class="tag-row">
           <span class="tag">HTML5</span>
           <span class="tag">CSS3</span>
           <span class="tag">UI Architecture</span>
-          <span class="tag">Web Accessibility</span>
+          <span class="tag">Web Performance</span>
         </div>
-        <a href="#apply-section" class="btn">Apply Now</a>
-        <a href="applications.html" class="btn-outline">Save Job ★</a>
+        <a href="#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-outline">Save Job &#9733;</a>
       </div>
 
       <div class="job-card">
-        <span class="pill-remote">REMOTE / HYBRID</span>
-        <span class="pill-salary">₹85,000 / Month</span>
-        <h3>Software Engineering Intern (C++ &amp; Systems)</h3>
-        <div class="meta"><strong>Company:</strong> Jane Street &bull; <strong>Location:</strong> Remote / Hong Kong &bull; <strong>Type:</strong> Internship</div>
-        <p>Build ultra-low-latency trading infrastructure, optimize algorithms, and solve complex systems problems.</p>
+        <div class="badge-bar">
+          <span class="pill-remote">INTERNSHIP</span>
+          <span class="pill-type">REMOTE / HYBRID</span>
+          <span class="pill-salary">Stipend: ₹85,000 / Month</span>
+        </div>
+        <h3>Software Engineering Intern (C++ &amp; Low-Latency Systems)</h3>
+        <div class="meta"><strong>Company:</strong> Jane Street &bull; <strong>Location:</strong> Remote / Hong Kong &bull; <strong>Duration:</strong> 12 Weeks</div>
+        <p>Architect high-throughput trading engines, optimize memory layouts, and solve algorithmic systems challenges.</p>
         <div class="tag-row">
           <span class="tag">C++</span>
           <span class="tag">Data Structures</span>
           <span class="tag">Algorithms</span>
-          <span class="tag">Linux</span>
+          <span class="tag">Linux Kernel</span>
         </div>
-        <a href="#apply-section" class="btn">Apply Now</a>
-        <a href="applications.html" class="btn-outline">Save Job ★</a>
+        <a href="#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-outline">Save Job &#9733;</a>
       </div>
 
       <div class="job-card">
-        <span class="pill-urgent">NEW ROLE</span>
-        <span class="pill-salary">₹22.0 – 30.0 LPA</span>
+        <div class="badge-bar">
+          <span class="pill-urgent">HIGH DEMAND</span>
+          <span class="pill-type">FULL-TIME</span>
+          <span class="pill-salary">CTC: ₹22.0 &ndash; 30.0 LPA</span>
+        </div>
         <h3>GPU &amp; AI Systems Software Engineer</h3>
-        <div class="meta"><strong>Company:</strong> Nvidia &bull; <strong>Location:</strong> Pune / Bengaluru &bull; <strong>Type:</strong> Full-Time</div>
-        <p>Develop high-performance computing tools, graphics drivers, and deep learning acceleration pipelines.</p>
+        <div class="meta"><strong>Company:</strong> Nvidia &bull; <strong>Location:</strong> Pune / Bengaluru &bull; <strong>Experience:</strong> 0&ndash;3 Years</div>
+        <p>Develop parallel computing libraries, graphics drivers, and hardware-accelerated neural network pipelines.</p>
         <div class="tag-row">
           <span class="tag">C / C++</span>
           <span class="tag">Python</span>
           <span class="tag">Parallel Computing</span>
+          <span class="tag">System Design</span>
         </div>
-        <a href="#apply-section" class="btn">Apply Now</a>
-        <a href="applications.html" class="btn-outline">Save Job ★</a>
+        <a href="#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-outline">Save Job &#9733;</a>
       </div>
 
       <div class="job-card">
-        <span class="pill-remote">FULL-TIME</span>
-        <span class="pill-salary">₹10.0 – 14.0 LPA</span>
+        <div class="badge-bar">
+          <span class="pill-remote">FINTECH</span>
+          <span class="pill-type">FULL-TIME</span>
+          <span class="pill-salary">CTC: ₹10.0 &ndash; 14.0 LPA</span>
+        </div>
         <h3>Junior Data &amp; FinTech Analyst</h3>
-        <div class="meta"><strong>Company:</strong> Paytm &bull; <strong>Location:</strong> Noida / Hyderabad &bull; <strong>Type:</strong> Full-Time</div>
-        <p>Analyze digital payment trends, build merchant dashboards, and automate daily transaction reporting.</p>
+        <div class="meta"><strong>Company:</strong> Paytm &bull; <strong>Location:</strong> Noida / Hyderabad &bull; <strong>Experience:</strong> Fresher / 1 Year</div>
+        <p>Analyze UPI transaction metrics, automate merchant risk dashboards, and build structured financial reports.</p>
         <div class="tag-row">
           <span class="tag">Python</span>
           <span class="tag">SQL</span>
           <span class="tag">Data Analytics</span>
+          <span class="tag">Reporting</span>
         </div>
-        <a href="#apply-section" class="btn">Apply Now</a>
-        <a href="applications.html" class="btn-outline">Save Job ★</a>
+        <a href="#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-outline">Save Job &#9733;</a>
       </div>
     </div>
 
-    <!-- 3-Step Workflow Banner -->
+    <!-- 3-Step Workflow & Candidate Guide -->
     <div class="box center-text">
-      <h2>How Our Portal Works</h2>
+      <h2>How Your Application Moves Forward</h2>
+      <p class="section-sub">A transparent three-stage hiring pipeline designed for speed.</p>
+
       <div class="step-box">
-        <span class="step-num">STEP 1</span>
-        <h4>Create Profile</h4>
-        <p>Add your skills, education, and upload your latest resume.</p>
+        <span class="step-num">STAGE 01</span>
+        <h4>Build Verified Profile</h4>
+        <p>Showcase your coding stack, academic record, GitHub links, and updated PDF resume.</p>
       </div>
       <div class="step-box">
-        <span class="step-num">STEP 2</span>
-        <h4>Filter &amp; Save</h4>
-        <p>Search verified openings and bookmark your favorite companies.</p>
+        <span class="step-num">STAGE 02</span>
+        <h4>Target &amp; Bookmark</h4>
+        <p>Filter openings by role type, save top picks, and submit direct applications in one click.</p>
       </div>
       <div class="step-box">
-        <span class="step-num">STEP 3</span>
-        <h4>Apply &amp; Track</h4>
-        <p>Submit applications in seconds and monitor live status updates.</p>
+        <span class="step-num">STAGE 03</span>
+        <h4>Track Live Status</h4>
+        <p>Monitor Applied, Under Review, and Shortlisted milestones in real time.</p>
       </div>
     </div>
 
-    <!-- Job Application Form -->
-    <div id="apply-section" class="box form-highlight">
-      <h2>Quick Job Application</h2>
-      <p class="section-sub">Fill in your details below to apply directly to your chosen company.</p>
-      <form action="applications.html" method="get">
-        <label for="applicant-name">Full Name *</label>
-        <input type="text" id="applicant-name" name="applicant_name" placeholder="Enter your full name" required>
+    <!-- Two-Tone Quick Application Card -->
+    <div id="apply-section" class="apply-wrapper">
+      <div class="apply-header">
+        <span class="apply-tag">DIRECT SUBMISSION</span>
+        <h2>Quick Job Application</h2>
+        <p>Complete the form below to send your profile directly to the hiring team.</p>
+      </div>
 
-        <label for="applicant-email">Email Address *</label>
-        <input type="email" id="applicant-email" name="applicant_email" placeholder="you@example.com" required>
+      <div class="apply-body">
+        <form action="applications.html" method="get">
+          <label for="applicant-name">Full Name *</label>
+          <input type="text" id="applicant-name" name="applicant_name" placeholder="Enter your full name" required>
 
-        <label for="role">Select Target Job Role *</label>
-        <select id="role" name="role" required>
-          <option value="">-- Choose an Opening --</option>
-          <option value="google-fe">Frontend Web Developer - Google</option>
-          <option value="js-intern">Software Engineering Intern - Jane Street</option>
-          <option value="nvidia-ai">GPU &amp; AI Systems Software Engineer - Nvidia</option>
-          <option value="paytm-data">Junior Data &amp; FinTech Analyst - Paytm</option>
-        </select>
+          <label for="applicant-email">Email Address *</label>
+          <input type="email" id="applicant-email" name="applicant_email" placeholder="you@example.com" required>
 
-        <label for="resume-link">Resume / GitHub / Portfolio Link *</label>
-        <input type="url" id="resume-link" name="resume_link" placeholder="https://github.com/your-username" required>
+          <label for="role">Select Target Job Opening *</label>
+          <select id="role" name="role" required>
+            <option value="">-- Choose a Role --</option>
+            <option value="google-fe">Frontend Web Developer &mdash; Google (₹18&ndash;24 LPA)</option>
+            <option value="js-intern">Software Engineering Intern &mdash; Jane Street (₹85k/mo)</option>
+            <option value="nvidia-ai">GPU &amp; AI Systems Software Engineer &mdash; Nvidia (₹22&ndash;30 LPA)</option>
+            <option value="paytm-data">Junior Data &amp; FinTech Analyst &mdash; Paytm (₹10&ndash;14 LPA)</option>
+          </select>
 
-        <label for="message">Why should we hire you? *</label>
-        <textarea id="message" name="message" rows="4" placeholder="Highlight your top projects, coding skills, and experience..." required></textarea>
+          <label for="resume-link">Resume / GitHub / Portfolio URL *</label>
+          <input type="url" id="resume-link" name="resume_link" placeholder="https://github.com/your-username" required>
 
-        <button type="submit" class="btn">Submit Application &rarr;</button>
-      </form>
+          <label for="message">Why should we hire you? *</label>
+          <textarea id="message" name="message" rows="4" placeholder="Briefly describe your technical skills, projects, and problem-solving experience..." required></textarea>
+
+          <button type="submit" class="btn-submit">Submit Application &rarr;</button>
+        </form>
+      </div>
     </div>
 
   </div>
 
-  <!-- Footer -->
+  <!-- Rich Footer -->
   <div class="footer">
-    <p><strong>Job Board Portal</strong> &bull; Built with Pure HTML &amp; CSS</p>
-    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15</p>
+    <div class="footer-links">
+      <a href="index.html">Browse Jobs</a> &bull;
+      <a href="applications.html">Track Status</a> &bull;
+      <a href="profile.html">Candidate Profile</a> &bull;
+      <a href="admin.html">Employer &amp; Admin Panel</a> &bull;
+      <a href="login.html">Account Access</a>
+    </div>
+    <p><strong>JOB BOARD PORTAL</strong> &mdash; Structured Career &amp; Recruitment Management System</p>
+    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15 &bull; Built with Pure HTML5 &amp; CSS3</p>
   </div>
 
 </body>

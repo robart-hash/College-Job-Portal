@@ -8,12 +8,14 @@
 </head>
 <body>
 
+  <!-- Main Header & Navigation -->
   <div class="header">
-    <h1>Job Board Portal</h1>
+    <h1>JOB BOARD <span class="logo-accent">PORTAL</span></h1>
+    <p class="tagline">Verified Roles &bull; Direct Recruiter Access &bull; Zero Middlemen</p>
     <div class="nav">
       <a href="index.html">Find Jobs</a>
       <a href="applications.html">Applications &amp; Saved</a>
-      <a href="profile.html">Profile &amp; Resume</a>
+      <a href="profile.html" class="active-link">Profile &amp; Resume</a>
       <a href="admin.html">Post Job / Admin</a>
       <a href="login.html">Login / Register</a>
     </div>
@@ -21,43 +23,109 @@
 
   <div class="container">
 
-    <!-- Current Profile Details -->
-    <div class="box">
-      <h2>My Profile Summary</h2>
-      <p><strong>Full Name:</strong> Rahul Sharma</p>
-      <p><strong>Email:</strong> rahul.sharma@example.com</p>
-      <p><strong>Education:</strong> B.Tech in Computer Science &amp; Engineering</p>
-      <p><strong>Skills:</strong> HTML, CSS, C++, Python</p>
-      <p><strong>Current Resume:</strong> Rahul_Sharma_Resume.pdf</p>
+    <!-- Profile Hero Banner -->
+    <div class="hero-box">
+      <span class="hero-kicker">CANDIDATE PORTFOLIO</span>
+      <h2>Manage Your Verified Profile &amp; Resume</h2>
+      <p>Keep your academic background, technical skills, and latest PDF resume ready for instant recruiter screening.</p>
+
+      <div class="hero-actions">
+        <a href="#edit-profile" class="btn-hero">Edit Profile &amp; Resume &rarr;</a>
+        <a href="applications.html" class="btn-hero-outline">Track My Applications</a>
+      </div>
+
+      <!-- 4-Box Profile Metrics Row -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-number">95%</span>
+          <span class="stat-label">Profile Strength</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">PDF</span>
+          <span class="stat-label">Verified Resume</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Core Skills</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">Active</span>
+          <span class="stat-label">Recruiter Visibility</span>
+        </div>
+      </div>
     </div>
 
-    <!-- Edit Profile & Upload Resume Form -->
-    <div class="box">
-      <h2>Update Profile &amp; Resume</h2>
-      <form action="profile.html" method="get">
-        <label for="name">Full Name *</label>
-        <input type="text" id="name" name="name" value="Rahul Sharma" required>
+    <!-- Current Candidate Profile Summary Card -->
+    <div class="job-card">
+      <div class="badge-bar">
+        <span class="pill-remote">VERIFIED CANDIDATE</span>
+        <span class="pill-type">B.TECH CSE UNDERGRADUATE</span>
+        <span class="pill-salary">OPEN TO ROLES</span>
+      </div>
+      <h3>Rahul Sharma</h3>
+      <div class="meta"><strong>Email:</strong> rahul.sharma@example.com &bull; <strong>Location:</strong> Phagwara, Punjab, India &bull; <strong>Batch:</strong> 2026 &ndash; 2030</div>
+      <p><strong>Academic Qualification:</strong> Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</p>
+      <p><strong>Uploaded Resume:</strong> Rahul_Sharma_Resume.pdf <span class="badge-shortlisted">Verified &bull; Nov 2026</span></p>
 
-        <label for="email">Email Address *</label>
-        <input type="email" id="email" name="email" value="rahul.sharma@example.com" required>
+      <div class="tag-row">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">C++</span>
+        <span class="tag">Python</span>
+        <span class="tag">Data Structures</span>
+        <span class="tag">Git &amp; GitHub</span>
+      </div>
 
-        <label for="education">Education *</label>
-        <input type="text" id="education" name="education" value="B.Tech in Computer Science & Engineering" required>
+      <a href="#edit-profile" class="btn">Update Details</a>
+      <a href="index.html#job-list" class="btn-outline">Browse Matching Jobs</a>
+    </div>
 
-        <label for="skills">Skills *</label>
-        <input type="text" id="skills" name="skills" value="HTML, CSS, C++, Python" required>
+    <!-- Two-Tone Edit Profile & Resume Form -->
+    <div id="edit-profile" class="apply-wrapper">
+      <div class="apply-header">
+        <span class="apply-tag">PROFILE SETTINGS</span>
+        <h2>Update Profile &amp; Upload Resume</h2>
+        <p>Changes saved here will automatically attach to your future job applications.</p>
+      </div>
 
-        <label for="resume">Upload Resume (PDF or DOC) *</label>
-        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+      <div class="apply-body">
+        <form action="profile.html" method="get">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" value="Rahul Sharma" required>
 
-        <button type="submit" class="btn">Save Profile</button>
-      </form>
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" value="rahul.sharma@example.com" required>
+
+          <label for="education">Education &amp; University *</label>
+          <input type="text" id="education" name="education" value="B.Tech in Computer Science & Engineering" required>
+
+          <label for="skills">Technical Skills (Comma Separated) *</label>
+          <input type="text" id="skills" name="skills" value="HTML5, CSS3, C++, Python, Data Structures, Git" required>
+
+          <label for="portfolio">GitHub / LinkedIn / Portfolio Link *</label>
+          <input type="url" id="portfolio" name="portfolio" value="https://github.com/rahul-sharma" required>
+
+          <label for="resume">Upload New Resume (PDF or DOC) *</label>
+          <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+          <button type="submit" class="btn-submit">Save Profile Changes &rarr;</button>
+        </form>
+      </div>
     </div>
 
   </div>
-<br><br><br>
+
+  <!-- Rich Footer -->
   <div class="footer">
-    Job Board Portal | Group RK4P26EFA13 - RK4P26EFA15
+    <div class="footer-links">
+      <a href="index.html">Browse Jobs</a> &bull;
+      <a href="applications.html">Track Status</a> &bull;
+      <a href="profile.html">Candidate Profile</a> &bull;
+      <a href="admin.html">Employer &amp; Admin Panel</a> &bull;
+      <a href="login.html">Account Access</a>
+    </div>
+    <p><strong>JOB BOARD PORTAL</strong> &mdash; Structured Career &amp; Recruitment Management System</p>
+    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15 &bull; Built with Pure HTML5 &amp; CSS3</p>
   </div>
 
 </body>

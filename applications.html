@@ -8,11 +8,14 @@
 </head>
 <body>
 
+
+  <!-- Main Header & Navigation -->
   <div class="header">
-    <h1>Job Board Portal</h1>
+    <h1>JOB BOARD <span class="logo-accent">PORTAL</span></h1>
+    <p class="tagline">Verified Roles &bull; Direct Recruiter Access &bull; Zero Middlemen</p>
     <div class="nav">
       <a href="index.html">Find Jobs</a>
-      <a href="applications.html">Applications &amp; Saved</a>
+      <a href="applications.html" class="active-link">Applications &amp; Saved</a>
       <a href="profile.html">Profile &amp; Resume</a>
       <a href="admin.html">Post Job / Admin</a>
       <a href="login.html">Login / Register</a>
@@ -21,72 +24,167 @@
 
   <div class="container">
 
-    <!-- Status Tracking Table -->
-    <div class="box">
+    <!-- Dashboard Summary Hero Banner -->
+    <div class="hero-box">
+      <span class="hero-kicker">APPLICATION TRACKER</span>
+      <h2>Your Career Pipeline &amp; Bookmarked Roles</h2>
+      <p>Track real-time recruiter review stages, interview shortlists, and saved job openings in one organized dashboard.</p>
+
+      <div class="hero-actions">
+        <a href="index.html#job-list" class="btn-hero">Browse More Jobs &rarr;</a>
+        <a href="profile.html" class="btn-hero-outline">Update Resume</a>
+      </div>
+
+      <!-- 4-Box Application Metrics Row -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Total Applied</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Shortlisted</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Under Review</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Saved Jobs</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Tracking Table Box -->
+    <div id="status-table" class="box search-panel">
       <h2>My Application Status</h2>
+      <p class="section-sub">Live status updates across all submitted job and internship applications.</p>
+
+      <!-- Filter Stage Pills -->
+      <div class="category-bar">
+        <span class="cat-label">Filter by Stage:</span>
+        <a href="#status-table" class="cat-pill">All Applications (4)</a>
+        <a href="#status-table" class="cat-pill">Shortlisted (1)</a>
+        <a href="#status-table" class="cat-pill">Under Review (1)</a>
+        <a href="#status-table" class="cat-pill">Applied (1)</a>
+      </div>
+
       <table>
         <tr>
-          <th>Job Title</th>
+          <th>Job Role</th>
           <th>Company</th>
+          <th>Type &amp; Location</th>
           <th>Date Applied</th>
-          <th>Status</th>
+          <th>Current Status</th>
         </tr>
         <tr>
-          <td>Frontend Web Developer</td>
-          <td>NovaTech Solutions</td>
+          <td><strong>Frontend Web Developer</strong></td>
+          <td>Google</td>
+          <td>Full-Time &bull; Bengaluru</td>
           <td>24 Nov 2026</td>
-          <td class="status-green">Shortlisted</td>
+          <td><span class="badge-shortlisted">Shortlisted</span></td>
         </tr>
         <tr>
-          <td>Software Engineering Intern</td>
-          <td>CloudCore Systems</td>
+          <td><strong>Software Engineering Intern</strong></td>
+          <td>Jane Street</td>
+          <td>Internship &bull; Remote</td>
           <td>26 Nov 2026</td>
-          <td class="status-orange">Under Review</td>
+          <td><span class="badge-review">Under Review</span></td>
         </tr>
         <tr>
-          <td>Junior Data Analyst</td>
-          <td>FinMetric Analytics</td>
+          <td><strong>GPU &amp; AI Systems Engineer</strong></td>
+          <td>Nvidia</td>
+          <td>Full-Time &bull; Pune</td>
           <td>29 Nov 2026</td>
-          <td class="status-blue">Applied</td>
+          <td><span class="badge-applied">Applied</span></td>
         </tr>
         <tr>
-          <td>Backend Developer Trainee</td>
-          <td>Apex Digital</td>
+          <td><strong>Backend Systems Trainee</strong></td>
+          <td>Amazon</td>
+          <td>Full-Time &bull; Hyderabad</td>
           <td>15 Nov 2026</td>
-          <td class="status-red">Rejected</td>
+          <td><span class="badge-rejected">Not Selected</span></td>
         </tr>
       </table>
     </div>
 
-    <!-- Saved Items Section -->
-    <div class="box">
-      <h2>Saved Jobs</h2>
-      <table>
-        <tr>
-          <th>Job Title</th>
-          <th>Company</th>
-          <th>Location</th>
-          <th>Action</th>
-        </tr>
-        <tr>
-          <td>Frontend Web Developer</td>
-          <td>NovaTech Solutions</td>
-          <td>Bengaluru</td>
-          <td><a href="index.html#apply-section" class="btn">Apply Now</a></td>
-        </tr>
-        <tr>
-          <td>Junior Data Analyst</td>
-          <td>FinMetric Analytics</td>
-          <td>Hyderabad</td>
-          <td><a href="index.html#apply-section" class="btn">Apply Now</a></td>
-        </tr>
-      </table>
+    <!-- Saved Jobs Section (Styled with Matching Job Cards) -->
+    <div id="saved-jobs">
+      <h2 class="section-heading">Saved &amp; Bookmarked Jobs (2)</h2>
+
+      <div class="job-card">
+        <div class="badge-bar">
+          <span class="pill-remote">SAVED &#9733;</span>
+          <span class="pill-type">FULL-TIME</span>
+          <span class="pill-salary">CTC: ₹10.0 &ndash; 14.0 LPA</span>
+        </div>
+        <h3>Junior Data &amp; FinTech Analyst</h3>
+        <div class="meta"><strong>Company:</strong> Paytm &bull; <strong>Location:</strong> Noida / Hyderabad &bull; <strong>Saved On:</strong> 28 Nov 2026</div>
+        <p>Analyze UPI transaction metrics, automate merchant risk dashboards, and build structured financial reports.</p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Data Analytics</span>
+        </div>
+        <a href="index.html#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-danger">Remove Saved</a>
+      </div>
+
+      <div class="job-card">
+        <div class="badge-bar">
+          <span class="pill-remote">SAVED &#9733;</span>
+          <span class="pill-type">FULL-TIME</span>
+          <span class="pill-salary">CTC: ₹20.0 &ndash; 26.0 LPA</span>
+        </div>
+        <h3>Cloud Infrastructure &amp; Backend Engineer</h3>
+        <div class="meta"><strong>Company:</strong> Microsoft &bull; <strong>Location:</strong> Bengaluru, India &bull; <strong>Saved On:</strong> 30 Nov 2026</div>
+        <p>Build scalable cloud services, distributed storage APIs, and automated deployment pipelines.</p>
+        <div class="tag-row">
+          <span class="tag">C++</span>
+          <span class="tag">Cloud Systems</span>
+          <span class="tag">Distributed Computing</span>
+        </div>
+        <a href="index.html#apply-section" class="btn">Apply Now &rarr;</a>
+        <a href="applications.html" class="btn-danger">Remove Saved</a>
+      </div>
+    </div>
+
+    <!-- Status Stage Guide Box -->
+    <div class="box center-text">
+      <h2>Understanding Your Application Stages</h2>
+      <p class="section-sub">Here is what each status badge means in your hiring timeline.</p>
+
+      <div class="step-box">
+        <span class="step-num">STAGE 01 &bull; APPLIED</span>
+        <h4>Submission Received</h4>
+        <p>Your profile and resume link are logged in the recruiter's review queue.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">STAGE 02 &bull; UNDER REVIEW</span>
+        <h4>Technical Screening</h4>
+        <p>Hiring managers are evaluating your coding stack, projects, and resume.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">STAGE 03 &bull; SHORTLISTED</span>
+        <h4>Interview Round</h4>
+        <p>You have cleared initial screening and will receive interview scheduling details.</p>
+      </div>
     </div>
 
   </div>
-<br><br><br><br><br><br><br><br><br><br><br><br>
+
+  <!-- Rich Footer -->
   <div class="footer">
-    Job Board Portal | Group RK4P26EFA13 - RK4P26EFA15
+    <div class="footer-links">
+      <a href="index.html">Browse Jobs</a> &bull;
+      <a href="applications.html">Track Status</a> &bull;
+      <a href="profile.html">Candidate Profile</a> &bull;
+      <a href="admin.html">Employer &amp; Admin Panel</a> &bull;
+      <a href="login.html">Account Access</a>
+    </div>
+    <p><strong>JOB BOARD PORTAL</strong> &mdash; Structured Career &amp; Recruitment Management System</p>
+    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15 &bull; Built with Pure HTML5 &amp; CSS3</p>
   </div>
 
 </body>

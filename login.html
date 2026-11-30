@@ -8,68 +8,154 @@
 </head>
 <body>
 
+ 
+
+  <!-- Main Header & Navigation -->
   <div class="header">
-    <h1>Job Board Portal</h1>
+    <h1>JOB BOARD <span class="logo-accent">PORTAL</span></h1>
+    <p class="tagline">Verified Roles &bull; Direct Recruiter Access &bull; Zero Middlemen</p>
     <div class="nav">
       <a href="index.html">Find Jobs</a>
       <a href="applications.html">Applications &amp; Saved</a>
       <a href="profile.html">Profile &amp; Resume</a>
       <a href="admin.html">Post Job / Admin</a>
-      <a href="login.html">Login / Register</a>
+      <a href="login.html" class="active-link">Login / Register</a>
     </div>
   </div>
 
   <div class="container">
 
-    <!-- Login Form -->
-    <div class="box">
-      <h2>User Login</h2>
+    <!-- Account Access Hero Banner -->
+    <div class="hero-box">
+      <span class="hero-kicker">ACCOUNT &amp; ROLE ACCESS</span>
+      <h2>Sign In or Create Your Career Portal Account</h2>
+      <p>Access your candidate dashboard, manage saved openings, or sign in as an employer or administrator to moderate listings.</p>
+
+      <div class="hero-actions">
+        <a href="#login-section" class="btn-hero">User Login &darr;</a>
+        <a href="#register-section" class="btn-hero-outline">Create New Account &darr;</a>
+      </div>
+
+      <!-- 4-Box Access Metrics Row -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-number">3 Roles</span>
+          <span class="stat-label">Seeker / Employer / Admin</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">1-Click</span>
+          <span class="stat-label">Resume Attach</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Verified Listings</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">Application Tracking</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Login Card -->
+    <div id="login-section" class="box search-panel">
+      <h2>Existing User Login</h2>
+      <p class="section-sub">Sign in with your registered email and select your portal role.</p>
+
       <form action="index.html" method="get">
         <label for="login-email">Email Address *</label>
-        <input type="email" id="login-email" name="login_email" placeholder="Enter your email" required>
+        <input type="email" id="login-email" name="login_email" placeholder="you@example.com" required>
 
         <label for="login-password">Password *</label>
-        <input type="password" id="login-password" name="login_password" placeholder="Enter your password" required>
+        <input type="password" id="login-password" name="login_password" placeholder="Enter your password" minlength="6" required>
 
         <label for="role">Login As *</label>
         <select id="role" name="role" required>
-          <option value="candidate">Job Seeker</option>
-          <option value="employer">Employer</option>
-          <option value="admin">Admin</option>
+          <option value="candidate">Job Seeker / Candidate</option>
+          <option value="employer">Recruiter / Employer</option>
+          <option value="admin">Portal Administrator</option>
         </select>
 
-        <button type="submit" class="btn">Login</button>
+        <button type="submit" class="btn">Login to Portal &rarr;</button>
+        <a href="#register-section" class="btn-outline">New Here? Register</a>
       </form>
     </div>
 
-    <!-- Registration Form -->
-    <div class="box">
-      <h2>New User Registration</h2>
-      <form action="profile.html" method="get">
-        <label for="reg-name">Full Name *</label>
-        <input type="text" id="reg-name" name="reg_name" placeholder="Enter your full name" required>
+    <!-- 3-Role Access Overview -->
+    <div class="box center-text">
+      <h2>Role-Based Portal Access</h2>
+      <p class="section-sub">Choose the account type that matches how you use the Job Board Portal.</p>
 
-        <label for="reg-email">Email Address *</label>
-        <input type="email" id="reg-email" name="reg_email" placeholder="Enter your email" required>
+      <div class="step-box">
+        <span class="step-num">ROLE 01 &bull; JOB SEEKER</span>
+        <h4>Apply &amp; Track</h4>
+        <p>Search verified roles, save favorites, upload your PDF resume, and track live status updates.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">ROLE 02 &bull; EMPLOYER</span>
+        <h4>Post Opportunities</h4>
+        <p>Create structured job listings with salary bands, locations, and required skill tags.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">ROLE 03 &bull; ADMIN</span>
+        <h4>Verify &amp; Moderate</h4>
+        <p>Approve pending employer posts and remove unverified or flagged listings from the board.</p>
+      </div>
+    </div>
 
-        <label for="reg-type">Account Type *</label>
-        <select id="reg-type" name="reg_type" required>
-          <option value="">-- Select Account Type --</option>
-          <option value="candidate">Job Seeker</option>
-          <option value="employer">Employer</option>
-        </select>
+    <!-- Two-Tone New User Registration Card -->
+    <div id="register-section" class="apply-wrapper">
+      <div class="apply-header">
+        <span class="apply-tag">NEW REGISTRATION</span>
+        <h2>Create a New Portal Account</h2>
+        <p>Register in seconds to set up your candidate profile or start posting verified job openings.</p>
+      </div>
 
-        <label for="reg-password">Create Password *</label>
-        <input type="password" id="reg-password" name="reg_password" placeholder="Create a password" required>
+      <div class="apply-body">
+        <form action="profile.html" method="get">
+          <label for="reg-name">Full Name *</label>
+          <input type="text" id="reg-name" name="reg_name" placeholder="Enter your full name" minlength="3" required>
 
-        <button type="submit" class="btn">Register</button>
-      </form>
+          <label for="reg-email">Email Address *</label>
+          <input type="email" id="reg-email" name="reg_email" placeholder="you@example.com" required>
+
+          <label for="reg-type">Account Type *</label>
+          <select id="reg-type" name="reg_type" required>
+            <option value="">-- Select Account Type --</option>
+            <option value="candidate">Job Seeker / Candidate</option>
+            <option value="employer">Recruiter / Employer</option>
+          </select>
+
+          <label for="reg-track">Primary Career / Hiring Track *</label>
+          <select id="reg-track" name="reg_track" required>
+            <option value="">-- Choose Primary Track --</option>
+            <option value="swe">Software Engineering &amp; Web Development</option>
+            <option value="systems">C++ &amp; Low-Latency Systems</option>
+            <option value="ai-data">AI, GPU Computing &amp; Data Analytics</option>
+            <option value="fintech">FinTech &amp; Quantitative Research</option>
+          </select>
+
+          <label for="reg-password">Create Password (Minimum 6 Characters) *</label>
+          <input type="password" id="reg-password" name="reg_password" placeholder="Create a strong password" minlength="6" required>
+
+          <button type="submit" class="btn-submit">Create Account &rarr;</button>
+        </form>
+      </div>
     </div>
 
   </div>
-<br><br><br>
+
+  <!-- Rich Footer -->
   <div class="footer">
-    Job Board Portal | Group RK4P26EFA13 - RK4P26EFA15
+    <div class="footer-links">
+      <a href="index.html">Browse Jobs</a> &bull;
+      <a href="applications.html">Track Status</a> &bull;
+      <a href="profile.html">Candidate Profile</a> &bull;
+      <a href="admin.html">Employer &amp; Admin Panel</a> &bull;
+      <a href="login.html">Account Access</a>
+    </div>
+    <p><strong>JOB BOARD PORTAL</strong> &mdash; Structured Career &amp; Recruitment Management System</p>
+    <p class="footer-sub">Group RK4P26EFA13 &ndash; RK4P26EFA15 &bull; Built with Pure HTML5 &amp; CSS3</p>
   </div>
 
 </body>
